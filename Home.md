@@ -1,1 +1,1 @@
-Welcome to the nulloy wiki!
+[Translations Status](https://github.com/sergey-vlasov/nulloy/wiki/Translations-Status)
