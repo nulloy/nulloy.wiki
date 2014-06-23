@@ -3,7 +3,7 @@ If you would like to have Nulloy in your language, please use this already trans
 | Language | Status |
 |----------|--------|
 | **French** | **In progress** |
-| *German* | **Done** |
+| **German** | **Done** |
 | **Polish** | **Done** |
 | **Russian** | **Done** |
 | **Spanish** | **In progress** |
