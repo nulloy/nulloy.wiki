@@ -1,4 +1,4 @@
-If you would like to have Nulloy in your language, please use this already translated Russian file [ru.ts](https://github.com/sergey-vlasov/nulloy/raw/devel/src/i18n/ru.ts) as a template. Simply replace the Russian lines with corresponding lines in your language. To void unnecessary work please check the status below, someone may be already doing the work. If you want to reserve a slot or send a completed translation, email to hello@nulloy.com. Thank you!
+If you would like to have Nulloy in your language, please use this already translated Russian file [ru.ts](https://github.com/sergey-vlasov/nulloy/raw/devel/src/i18n/ru.ts) as a template. Simply replace the Russian lines with corresponding lines in your language. To void unnecessary work please check the status below, someone may be already doing it. If you want to reserve a slot or send a completed translation, email to hello@nulloy.com. Thank you!
 
 | Language | Status |
 |----------|--------|
