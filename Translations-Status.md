@@ -3,13 +3,13 @@ If you would like to have Nulloy in your language, please use this already trans
 | Language | Status |
 |----------|--------|
 | **French** | **In progress** |
+| *German* | **Done** |
 | **Polish** | **Done** |
 | **Russian** | **Done** |
 | **Spanish** | **In progress** |
 | Chinese | Not started |
 | Czech | Not started |
 | Finnish | Not started |
-| German | Not started |
 | Hebrew | Not started |
 | Hindi | Not started |
 | Italian | Not started |
