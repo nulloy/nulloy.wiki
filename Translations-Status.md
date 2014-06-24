@@ -6,7 +6,7 @@ Thank you!
 
 | Language | Status |
 |----------|--------|
-| **French** | **In progress** |
+| **French** | **Done** |
 | **German** | **Done** |
 | **Polish** | **Done** |
 | **Russian** | **Done** |
