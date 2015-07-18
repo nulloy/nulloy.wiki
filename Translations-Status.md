@@ -12,6 +12,7 @@ Thank you!
 | **German** | **Done** |
 | **Polish** | **Done** |
 | **Russian** | **Done** |
+| **Spanish** | **Done** |
 | Chinese | Not started |
 | Czech | Not started |
 | Finnish | Not started |
@@ -22,7 +23,6 @@ Thank you!
 | Korean | Not started |
 | Norwegian | Not started |
 | Punjabi | Not started |
-| Spanish | Not started |
 | Swedish | Not started |
 | Turkish | Not started |
 | Vietnamese | Not started |
