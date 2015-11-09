@@ -13,6 +13,7 @@ Thank you!
 | **Polish** | **Done** |
 | **Russian** | **Done** |
 | **Spanish** | **Done** |
+| **Ukrainian** | **Done** |
 | Chinese | Not started |
 | Czech | Not started |
 | Finnish | Not started |
