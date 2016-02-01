@@ -2,7 +2,7 @@ If you would like to have Nulloy in your language, please use this already trans
 
 To avoid unnecessary work please check the status below, someone may be already doing it. If you want to reserve a slot or send completed translation, email to hello@nulloy.com, tweet [@nulloy](https://twitter.com/nulloy), or use any other means. **Please report translations errors, if found!**
 
-_If you would like to be mentioned in translation contributors dialog, please also send me your name or nickname. This is optional._
+Please also send me your name or nickname to be mentioned in translation contributors dialog.
 
 Thank you!
 
