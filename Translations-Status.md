@@ -16,6 +16,7 @@ Thank you!
 | **Ukrainian** | **Done** |
 | **Lithuanian** | **Done** |
 | **Chinese** | **Done** |
+| **Dutch** | **Done** |
 | Czech | Not started |
 | Finnish | Not started |
 | Hebrew | Not started |
