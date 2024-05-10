@@ -1,0 +1,1 @@
+* https://gitlab.com/vitaly-zdanevich/nulloy-theme-night
