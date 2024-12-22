@@ -17,13 +17,13 @@ Thank you!
 | **Lithuanian** | **Done** |
 | **Chinese** | **Done** |
 | **Dutch** | **Done** |
+| **Korean** | **Done** |
 | Czech | Not started |
 | Finnish | Not started |
 | Hebrew | Not started |
 | Hindi | Not started |
 | Italian | Not started |
 | Japanese | Not started |
-| Korean | Not started |
 | Norwegian | Not started |
 | Punjabi | Not started |
 | Swedish | Not started |
